@@ -4347,3 +4347,58 @@ Caused by: org.hibernate.HibernateException: Unable to determine Dialect without
 2026-12-23T13:02:53.310+05:30 DEBUG 13144 --- [disha-clinic-backend] [http-nio-9094-exec-3] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [application/json] and supported [application/json, application/*+json]
 2026-12-23T13:02:53.311+05:30 DEBUG 13144 --- [disha-clinic-backend] [http-nio-9094-exec-3] m.m.a.RequestResponseBodyMethodProcessor : Writing [HomePageResponse[status=Published, unpublishedChanges=false, everPublished=true, draftUpdatedAt=2026 (truncated)...]
 2026-12-23T13:02:53.312+05:30 DEBUG 13144 --- [disha-clinic-backend] [http-nio-9094-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-12-23T13:31:03.076+05:30  WARN 13144 --- [disha-clinic-backend] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m40s293ms813µs500ns).
+2026-12-23T13:41:52.480+05:30  WARN 13144 --- [disha-clinic-backend] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=49s264ms819µs300ns).
+2026-12-23T13:52:07.967+05:30  WARN 13144 --- [disha-clinic-backend] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m45s372ms656µs700ns).
+2026-12-23T14:11:01.156+05:30  WARN 13144 --- [disha-clinic-backend] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m23s127ms600µs100ns).
+2026-12-23T14:26:13.970+05:30  WARN 13144 --- [disha-clinic-backend] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m19s392ms499µs800ns).
+2026-12-23T14:36:35.220+05:30  WARN 13144 --- [disha-clinic-backend] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m21s184ms942µs100ns).
+2026-12-23T14:59:14.052+05:30  WARN 13144 --- [disha-clinic-backend] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m38s482ms446µs700ns).
+2026-12-23T15:05:54.185+05:30  INFO 13144 --- [disha-clinic-backend] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-23T15:05:54.199+05:30  INFO 13144 --- [disha-clinic-backend] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-23T15:05:54.224+05:30  INFO 13144 --- [disha-clinic-backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T15:05:54.247+05:30  INFO 13144 --- [disha-clinic-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-23T15:05:54.254+05:30  INFO 13144 --- [disha-clinic-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-23T15:06:10.536+05:30  INFO 3176 --- [disha-clinic-backend] [main] c.d.DishaClinicBackendApplication        : Starting DishaClinicBackendApplication using Java 21.0.10 with PID 3176 (C:\Users\Admin\Downloads\disha-clinic-backend-updated\disha-clinic-backend\disha-clinic-backend\target\classes started by Admin in C:\Users\Admin\Downloads\disha-clinic-backend-updated\disha-clinic-backend\disha-clinic-backend)
+2026-12-23T15:06:10.542+05:30  INFO 3176 --- [disha-clinic-backend] [main] c.d.DishaClinicBackendApplication        : No active profile set, falling back to 1 default profile: "default"
+2026-12-23T15:06:11.520+05:30  INFO 3176 --- [disha-clinic-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-23T15:06:11.641+05:30  INFO 3176 --- [disha-clinic-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 110 ms. Found 12 JPA repository interfaces.
+2026-12-23T15:06:12.285+05:30  INFO 3176 --- [disha-clinic-backend] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 9094 (http)
+2026-12-23T15:06:12.302+05:30  INFO 3176 --- [disha-clinic-backend] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-23T15:06:12.302+05:30  INFO 3176 --- [disha-clinic-backend] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-12-23T15:06:12.369+05:30  INFO 3176 --- [disha-clinic-backend] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1753 ms
+2026-12-23T15:06:12.582+05:30  INFO 3176 --- [disha-clinic-backend] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-23T15:06:12.660+05:30  INFO 3176 --- [disha-clinic-backend] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-12-23T15:06:13.192+05:30  INFO 3176 --- [disha-clinic-backend] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-23T15:06:13.232+05:30  INFO 3176 --- [disha-clinic-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-23T15:06:13.426+05:30  INFO 3176 --- [disha-clinic-backend] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2b62475a
+2026-12-23T15:06:13.428+05:30  INFO 3176 --- [disha-clinic-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-23T15:06:13.530+05:30  INFO 3176 --- [disha-clinic-backend] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/disha_clinic_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: disha_clinic_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-23T15:06:15.075+05:30  INFO 3176 --- [disha-clinic-backend] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-23T15:06:15.433+05:30  INFO 3176 --- [disha-clinic-backend] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T15:06:15.530+05:30  INFO 3176 --- [disha-clinic-backend] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-23T15:06:16.777+05:30  WARN 3176 --- [disha-clinic-backend] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-23T15:06:16.883+05:30  INFO 3176 --- [disha-clinic-backend] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name noUserDetails
+2026-12-23T15:06:17.171+05:30 DEBUG 3176 --- [disha-clinic-backend] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 124 mappings in 'requestMappingHandlerMapping'
+2026-12-23T15:06:17.194+05:30 DEBUG 3176 --- [disha-clinic-backend] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**, /uploads/**] in 'resourceHandlerMapping'
+2026-12-23T15:06:17.222+05:30 DEBUG 3176 --- [disha-clinic-backend] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-12-23T15:06:17.266+05:30 DEBUG 3176 --- [disha-clinic-backend] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-12-23T15:06:17.352+05:30  INFO 3176 --- [disha-clinic-backend] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 9094 (http) with context path '/'
+2026-12-23T15:06:17.357+05:30  INFO 3176 --- [disha-clinic-backend] [main] c.d.DishaClinicBackendApplication        : Started DishaClinicBackendApplication in 7.579 seconds (process running for 8.417)
+2026-12-23T15:06:17.534+05:30  INFO 3176 --- [disha-clinic-backend] [main] com.dishaclinic.config.DataSeeder        : DataSeeder: an admin with Login Number 100001 already exists, nothing to seed.
+2026-12-23T15:20:30.479+05:30  INFO 3176 --- [disha-clinic-backend] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-23T15:20:30.492+05:30  INFO 3176 --- [disha-clinic-backend] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-23T15:20:30.501+05:30  INFO 3176 --- [disha-clinic-backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T15:20:30.510+05:30  INFO 3176 --- [disha-clinic-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-23T15:20:30.529+05:30  INFO 3176 --- [disha-clinic-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

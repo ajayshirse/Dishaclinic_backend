@@ -63,6 +63,7 @@ public class SecurityConfig implements WebMvcConfigurer {
                         .requestMatchers(HttpMethod.GET, "/api/public/website-images/*").permitAll()   // logo / favicon / social image (random key in the URL)
                         .requestMatchers(HttpMethod.GET, "/api/public/**").permitAll()
                         .requestMatchers(HttpMethod.GET, "/uploads/**").permitAll()   // photos are shown in <img> tags; the file names are random
+                        .requestMatchers(HttpMethod.POST, "/api/public/forms").permitAll()   // website forms
                         .requestMatchers("/error").permitAll()
                         .anyRequest().authenticated())
                 .addFilterBefore(new JwtAuthenticationFilter(jwt, admins), UsernamePasswordAuthenticationFilter.class);

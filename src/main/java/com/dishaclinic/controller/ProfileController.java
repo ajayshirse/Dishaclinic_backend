@@ -25,6 +25,24 @@ public class ProfileController {
     @Autowired
     private ProfileService profileService;
 
+    @Autowired
+    private com.dishaclinic.repository.AdminRepository admins;
+
+    /** Panel preferences and theme of the signed-in admin (JSON text). */
+    @GetMapping(value = "/ui-settings", produces = MediaType.APPLICATION_JSON_VALUE)
+    public String uiSettings(Authentication auth) {
+        String json = admins.findById(id(auth)).orElseThrow().getUiSettings();
+        return json == null ? "{}" : json;
+    }
+
+    @PutMapping("/ui-settings")
+    public void saveUiSettings(Authentication auth, @RequestBody String json) {
+        if (json.length() > 20_000) throw new org.springframework.web.server.ResponseStatusException(HttpStatus.BAD_REQUEST, "Too large");
+        var admin = admins.findById(id(auth)).orElseThrow();
+        admin.setUiSettings(json);
+        admins.save(admin);
+    }
+
     @GetMapping
     public ProfileResponse get(Authentication auth) {
         return profileService.get(id(auth));

@@ -169,6 +169,13 @@ public class Admin {
     public Instant getLastLoginAt() { return lastLoginAt; }
     public void setLastLoginAt(Instant lastLoginAt) { this.lastLoginAt = lastLoginAt; }
 
+    /** Panel preferences and theme, as JSON text. */
+    @Column(name = "ui_settings", columnDefinition = "TEXT")
+    private String uiSettings;
+
+    public String getUiSettings() { return uiSettings; }
+    public void setUiSettings(String uiSettings) { this.uiSettings = uiSettings; }
+
     public String getPhone() { return phone; }
     public void setPhone(String phone) { this.phone = phone; }
     public String getDesignation() { return designation; }
